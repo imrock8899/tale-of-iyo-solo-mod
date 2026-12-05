@@ -6,22 +6,39 @@ A Windows companion for solo raid challenges and encounter practice in *Ghost of
 
 ## Play solo
 
-Download **SoloRaidGuard.exe** under **Assets**. Start the game and enter a solo Legends lobby or mission. Run the app, approve the Windows administrator prompt, select your chapter mode, and enable the mod. The in-game watermark shows the active version. Language and mode preferences are saved.
+Download **TaleOfIyoSoloMod.exe** under **Assets** and double-click it. The Windows x64 app asks for administrator access. No installation or additional components are required.
 
-| Encounter | Solo mechanics |
-| --- | --- |
-| Oni treasure | Open Oni treasure on your own. |
-| Chapter I · Ascension | Take the four challenges on one character. Each completed challenge counts once. Original keeps the debuffs and ultimate restrictions. Easy clears the completed challenge’s debuff. Enhanced keeps debuffs and allows the L1 + R1 ultimate at its usual Resolve cost. |
-| Chapter II · Blood ritual | Step into both side pools to keep them active. Central kills then award runes. Return to either side pool to cleanse corruption. |
-| Chapter II · Ritual totems | In Easy mode, step away after a missed attempt and return to retry. Original keeps the original retry rules. |
+This release supports solo raid practice in Chapters I and II. A solo clear is much harder than a four-player clear and still requires difficult bomb jumps and well-timed bare-handed totem strikes. Enable the mod in a solo Legends lobby or mission. A detected teammate turns the mod off.
+
+Both chapters default to **Standard Challenge** on first launch. Each chapter remembers your last choice. **Original** uses the game's own chapter mechanics. The solo room check and solo Oni treasure apply across modes.
+
+| Mode | Chapter I · Ascension | Chapter II · Blood pools and ritual totems |
+| --- | --- | --- |
+| Standard Challenge | Take all four challenges on one character. Each distinct completion counts. Debuffs remain, and the L1 + R1 ultimate uses its normal Resolve cost. | Each side pool stays active for 60 seconds after every exit. Each totem has three extra retries per checkpoint. |
+| Easy | Completing the first challenge you accepted clears its debuff once per attempt. Later challenges retain their debuffs. | Side pools stay active after entry. Retreat after a missed totem strike to try again. |
+| Original | Native challenge pickups, restrictions, counters and settlement. | Native pool activation, cleansing and totem retry rules. |
+
+In the solo blood ritual, central kills award runes while both side pools are active. Return to a side pool to cleanse corruption.
+
+Keep the mod open through results and loading. Gameplay resumes after the next solo mission is confirmed.
 
 ## 中文使用说明
 
-本工具适合想独自挑战伊代突袭或练习特定机制的《对马岛之魂：奇谭》玩家。在下载页的 **Assets** 中选择 **SoloRaidGuard.exe**。进入奇谭单人大厅或关卡后运行程序，允许 Windows 管理员权限请求，再选择章节模式并开启 Mod。右上角可以切换中文，语言和模式会保存到下次启动。
+在 **Assets** 下载 **TaleOfIyoSoloMod.exe**，双击运行并允许 Windows 管理员权限请求。支持 Windows x64，无需安装或额外前置组件。
 
-- **通用**：支持单人开启鬼兵财宝。
-- **第一章**：一人可接取四项进阶，按各项实际完成情况结算。原版保留负面效果和大招限制，简易会清除已完成挑战的负面效果，加强保留负面效果并放行 L1 + R1 大招。
-- **第二章**：踩亮双池后，中央击杀可获得符文，只有站进侧池才会降低腐化。简易模式下，仪式图腾错过时机后可退开再试。
+本版供伊代突袭第一章、第二章单人挑战与练习使用。单人通关比四人组队难得多，仍需掌握高难度炸点跳和空手劈图腾。在奇谭单人大厅或单人关卡开启 Mod。检测到队友时会自动关闭。
+
+首次启动时，两章都默认选中**标准挑战（推荐）**。之后各章会记住上次的模式。原版沿用游戏自身的章节机制，各模式都保留单人房间检测和单人鬼兵财宝。
+
+| 模式 | 第一章 · 进阶挑战 | 第二章 · 血池与仪式图腾 |
+| --- | --- | --- |
+| 标准挑战 | 同一角色可接四项挑战，按实际完成的项目结算。保留负面效果，放行 L1 + R1 大招，正常消耗决意。 | 两个侧池各自在每次离开后保持激活 60 秒。每个图腾有 3 次额外重试，重置检查点后分别补满。 |
+| 简易 | 每轮仅在最先接取的挑战完成时清除该挑战的负面效果。 | 两个侧池踩入后持续激活。图腾失手后可退开再试。 |
+| 原版 | 接取、限制、计数与结算遵循游戏原有规则。 | 血池激活、净化和图腾重试遵循游戏原有规则。 |
+
+单人血池仪式中，双池同时激活时在中央击杀可获得符文，站进侧池可以净化腐化。
+
+结算、读图和回到大厅时，总开关保持开启。下一局确认单人后自动恢复。
 
 ## Fair play · 公平使用
 
