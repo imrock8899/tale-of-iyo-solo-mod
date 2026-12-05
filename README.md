@@ -6,6 +6,8 @@ A Windows companion for solo raid challenges and encounter practice in *Ghost of
 
 ## Play solo
 
+**Game compatibility.** Mod v0.6.6 was tested with the Steam version of Ghost of Tsushima DIRECTOR'S CUT, game file version **1053.9.1110.1020** (Steam Build ID **26564530**). Game updates may affect compatibility. If your version differs, check the latest mod release notes before enabling the mod.
+
 Download **TaleOfIyoSoloMod.exe** under **Assets** and double-click it. The Windows x64 app asks for administrator access. No installation or additional components are required.
 
 This release supports solo raid practice in Chapters I and II. A solo clear is much harder than a four-player clear and still requires difficult bomb jumps and well-timed bare-handed totem strikes. Enable the mod in a solo Legends lobby or mission. A detected teammate turns the mod off.
@@ -23,6 +25,8 @@ In the solo blood ritual, central kills award runes while both side pools are ac
 Keep the mod open through results and loading. Gameplay resumes after the next solo mission is confirmed.
 
 ## 中文使用说明
+
+**游戏版本兼容性**　本 Mod v0.6.6 的测试环境为 Steam 版《对马岛之魂 导演剪辑版》，游戏文件版本 **1053.9.1110.1020**（Steam Build ID **26564530**）。游戏更新可能影响兼容性。如果你的游戏版本与此处不同，请先查看最新版 Mod 的发布说明，再开启 Mod。
 
 在 **Assets** 下载 **TaleOfIyoSoloMod.exe**，双击运行并允许 Windows 管理员权限请求。支持 Windows x64，无需安装或额外前置组件。
 
